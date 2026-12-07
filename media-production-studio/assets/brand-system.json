@@ -1,0 +1,43 @@
+{
+  "name": "Green & Gold",
+  "colors": {
+    "background": "#122F29",
+    "accent": "#E9C183",
+    "text": "#FFFDF6",
+    "muted": "#DBE5DA"
+  },
+  "fonts": {
+    "chinese": "Noto Sans CJK SC",
+    "english": "Inter"
+  },
+  "shorts": {
+    "width": 1080,
+    "height": 1920,
+    "topSafe": 160,
+    "bottomSafe": 280,
+    "rightSafe": 120
+  },
+  "landscape": {
+    "width": 1920,
+    "height": 1080,
+    "topSafe": 90,
+    "bottomSafe": 110,
+    "rightSafe": 100
+  },
+  "covers": [
+    "question",
+    "checklist",
+    "explainer",
+    "case",
+    "data"
+  ],
+  "motion": {
+    "framesAt30Fps": 12,
+    "easing": "ease-out"
+  },
+  "logo": {
+    "source": null,
+    "position": "top-left",
+    "maxWidthFraction": 0.15
+  }
+}

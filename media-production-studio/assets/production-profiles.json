@@ -1,0 +1,64 @@
+{
+  "tiers": {
+    "quick": {
+      "motion": "essential labels and cover transition",
+      "reviewPasses": 1
+    },
+    "standard": {
+      "motion": "cover, key terms and data cards",
+      "reviewPasses": 1
+    },
+    "premium": {
+      "motion": "custom storyboard and layered cues",
+      "reviewPasses": 2
+    },
+    "flagship": {
+      "motion": "custom visual direction, transitions and sound design",
+      "reviewPasses": 3
+    }
+  },
+  "modes": {
+    "presenter": "Direct explanation and natural delivery",
+    "news": "Dated sources and clear distinction between fact and commentary",
+    "campus": "Verified campus footage and factual labels",
+    "policy": "Effective dates, conditions and exceptions",
+    "interview": "Natural answers and reaction shots",
+    "brand": "Consistent visuals and verified brand claims",
+    "story": "Narrative beats and mood changes",
+    "chat": "Legible conversation timing and anonymized identities",
+    "avatar": "External avatar workflow, identity consistency and lip sync",
+    "documentary": "Location, continuity and original ambience",
+    "carousel": "One key point per card and a clear reading order"
+  },
+  "platforms": {
+    "wechat": {
+      "broll": [
+        20,
+        35
+      ],
+      "firstFrameCover": true
+    },
+    "douyin": {
+      "broll": [
+        30,
+        45
+      ],
+      "firstFrameCover": true
+    },
+    "bilibili": {
+      "broll": [
+        15,
+        35
+      ],
+      "firstFrameCover": true
+    },
+    "xiaohongshu": {
+      "firstCardHook": true
+    },
+    "zhihu": {}
+  },
+  "stillSeconds": [
+    2,
+    5
+  ]
+}
