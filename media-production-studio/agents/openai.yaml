@@ -1,0 +1,4 @@
+interface:
+  display_name: "Media Production Studio"
+  short_description: "Edit social videos and clone authorized voices locally"
+  default_prompt: "Use $media-production-studio to edit these source clips, prepare platform-specific assets, and audition the authorized narration."
